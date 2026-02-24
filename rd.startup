@@ -1,0 +1,7 @@
+#quagga start
+systemctl start quagga
+#Iniciar servicio de DNS
+systemctl start bind9
+#nat
+iptables -A POSTROUTING -t nat -j MASQUERADE -o eth3
+

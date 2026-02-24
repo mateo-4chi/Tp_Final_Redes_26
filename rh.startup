@@ -1,0 +1,5 @@
+#quagga start
+systemctl start quagga
+#arranca el dhcp
+systemctl start isc-dhcp-server
+
