@@ -1,0 +1,4 @@
+# Configuracion del Host K
+ip a add 10.2.96.13/30 dev eth0
+ip r add default via 10.2.96.14
+

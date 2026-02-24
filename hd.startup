@@ -1,0 +1,4 @@
+# Configuracion del Host D
+ip a add 10.2.2.1/21 dev eth0
+ip r add default via 10.2.7.254
+

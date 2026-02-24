@@ -1,0 +1,4 @@
+# Configuracion del Host L
+ip a add 10.2.96.17/30 dev eth0
+ip r add default via 10.2.96.18
+

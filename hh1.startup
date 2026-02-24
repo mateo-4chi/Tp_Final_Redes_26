@@ -1,0 +1,2 @@
+# Configuracion del Host H1
+dhclient eth0

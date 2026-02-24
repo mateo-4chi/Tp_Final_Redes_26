@@ -1,0 +1,39 @@
+$TTL 604800
+@          IN          SOA    quattrocchi.izo. root.quattrocchi.izo. (
+                         2      ; Serial
+                    604800      ; Refresh
+                     86400      ; Retry
+                   2419200      ; Expire
+                    604800 )    ; Negative Cache TTL
+; Servidor DNS
+@       IN  NS      quattrocchi.izo.
+
+; Bloque 10.X.X.X
+1.0.0      IN      PTR       hb.quattrocchi.izo.
+1.0.5      IN      PTR       hc.quattrocchi.izo.
+1.2.2      IN      PTR       hd.quattrocchi.izo.
+1.0.3      IN      PTR       he.quattrocchi.izo.
+1.64.2      IN      PTR       hf.quattrocchi.izo.
+9.64.2      IN      PTR       hg.quattrocchi.izo.
+1.128.2      IN      PTR       hh1.quattrocchi.izo.
+2.128.2      IN      PTR       hh2.quattrocchi.izo.
+1.96.2      IN      PTR       hi.quattrocchi.izo.
+9.96.2      IN      PTR       hj.quattrocchi.izo.
+13.96.2      IN      PTR       hk.quattrocchi.izo.
+17.96.2      IN      PTR       hl.quattrocchi.izo.
+21.96.2      IN      PTR       hm.quattrocchi.izo.
+25.96.2      IN      PTR       hn.quattrocchi.izo.
+
+254.255.1      IN      PTR       rb0.quattrocchi.izo.
+254.1.5      IN      PTR       rc0.quattrocchi.izo.
+254.7.2      IN      PTR       rd0.quattrocchi.izo.
+254.63.3      IN      PTR       re0.quattrocchi.izo.
+6.64.2      IN      PTR       rf0.quattrocchi.izo.
+10.64.2      IN      PTR       rg0.quattrocchi.izo.
+254.159.2      IN      PTR       rh0.quattrocchi.izo.
+6.96.2      IN      PTR       ri0.quattrocchi.izo.
+10.96.2      IN      PTR       rjn0.quattrocchi.izo.
+14.96.2      IN      PTR       rk0.quattrocchi.izo.
+18.96.2      IN      PTR       rlm1.quattrocchi.izo.
+22.96.2      IN      PTR       rlm0.quattrocchi.izo.
+26.96.2      IN      PTR       rjn1.quattrocchi.izo.

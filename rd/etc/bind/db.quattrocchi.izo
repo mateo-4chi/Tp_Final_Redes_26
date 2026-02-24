@@ -1,0 +1,87 @@
+$TTL 86400
+@   IN  SOA     quattrocchi.izo. root.quattrocchi.izo. (
+                2023100801  ; Serial
+                3600        ; Refresh
+                1800        ; Retry
+                1209600     ; Expire
+                86400 )     ; Minium TTL
+; Servidor DNS
+@       IN  NS      quattrocchi.izo.
+
+quattrocchi.izo.        IN      A      10.2.7.254
+
+ha.quattrocchi.izo.       IN      A     192.168.10.1
+hb.quattrocchi.izo.       IN      A     10.0.0.1
+hc.quattrocchi.izo.       IN      A     10.5.0.1
+hd.quattrocchi.izo.       IN      A     10.2.2.1
+he.quattrocchi.izo.       IN      A     10.3.0.1
+hf.quattrocchi.izo.       IN      A     10.2.64.1
+hg.quattrocchi.izo.       IN      A     10.2.64.9
+hh1.quattrocchi.izo.       IN      A     10.2.128.1
+hh2.quattrocchi.izo.       IN      A     10.2.128.2
+hi.quattrocchi.izo.       IN      A     10.2.96.1
+hj.quattrocchi.izo.       IN      A     10.2.96.9
+hk.quattrocchi.izo.       IN      A     10.2.96.13
+hl.quattrocchi.izo.       IN      A     10.2.96.17
+hm.quattrocchi.izo.       IN      A     10.2.96.21
+hn.quattrocchi.izo.       IN      A     10.2.96.25
+
+ra0.quattrocchi.izo.       IN      A     192.168.10.126
+ra1.quattrocchi.izo.       IN      A     192.168.0.2
+ra2.quattrocchi.izo.       IN      A     192.168.0.6
+ra3.quattrocchi.izo.       IN      A     192.168.0.9
+
+rb0.quattrocchi.izo.       IN      A     10.0.255.254
+rb1.quattrocchi.izo.       IN      A     192.168.0.49
+rb2.quattrocchi.izo.       IN      A     192.168.0.54
+rb3.quattrocchi.izo.       IN      A     192.168.0.22
+
+rc0.quattrocchi.izo.       IN      A     10.5.1.254
+rc1.quattrocchi.izo.       IN      A     192.168.0.34
+rc2.quattrocchi.izo.       IN      A     192.168.0.37
+
+rd0.quattrocchi.izo.       IN      A     10.2.7.254
+rd1.quattrocchi.izo.       IN      A     192.168.0.13
+rd2.quattrocchi.izo.       IN      A     192.168.0.17
+
+re0.quattrocchi.izo.       IN      A     10.3.63.254
+re1.quattrocchi.izo.       IN      A     192.168.0.50
+re2.quattrocchi.izo.       IN      A     192.168.0.58
+
+rf0.quattrocchi.izo.       IN      A     10.2.64.6
+rf1.quattrocchi.izo.       IN      A     192.168.0.57
+rf2.quattrocchi.izo.       IN      A     192.168.0.53
+rf3.quattrocchi.izo.       IN      A     192.168.0.46
+
+
+rg0.quattrocchi.izo.       IN      A     10.2.64.10
+rg1.quattrocchi.izo.       IN      A     192.168.0.10
+rg2.quattrocchi.izo.       IN      A     192.168.0.21
+rg3.quattrocchi.izo.       IN      A     192.168.0.25
+rg4.quattrocchi.izo.       IN      A     192.168.0.29
+
+rh0.quattrocchi.izo.       IN      A     10.2.159.254
+rh1.quattrocchi.izo.       IN      A     192.168.0.45
+rh2.quattrocchi.izo.       IN      A     192.168.0.42
+
+ri0.quattrocchi.izo.       IN      A     10.2.96.6
+ri1.quattrocchi.izo.       IN      A     192.168.0.38
+ri2.quattrocchi.izo.       IN      A     192.168.0.30
+
+rjn0.quattrocchi.izo.       IN      A     10.2.96.10
+rjn1.quattrocchi.izo.       IN      A     10.2.96.26
+rjn2.quattrocchi.izo.       IN      A     192.168.0.1
+rjn3.quattrocchi.izo.       IN      A     192.168.0.62
+
+rk0.quattrocchi.izo.       IN      A     10.2.96.14
+rk1.quattrocchi.izo.       IN      A     192.168.0.26
+rk2.quattrocchi.izo.       IN      A     192.168.0.18
+rk3.quattrocchi.izo.       IN      A     192.168.0.33
+rk4.quattrocchi.izo.       IN      A     192.168.0.41
+
+rlm0.quattrocchi.izo.       IN      A     10.2.96.22
+rlm1.quattrocchi.izo.       IN      A     10.2.96.18
+rlm2.quattrocchi.izo.       IN      A     192.168.0.61
+rlm3.quattrocchi.izo.       IN      A     192.168.0.14
+rlm4.quattrocchi.izo.       IN      A     192.168.0.5
+

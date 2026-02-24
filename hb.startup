@@ -1,0 +1,5 @@
+# Configuracion del Host B
+ip a add 10.0.0.1/15 dev eth0
+ip r add default via 10.0.255.254
+
+

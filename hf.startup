@@ -1,0 +1,4 @@
+# Configuracion del Host F
+ip a add 10.2.64.1/29 dev eth0
+ip r add default via 10.2.64.6
+

@@ -1,0 +1,2 @@
+#quagga start
+systemctl start quagga

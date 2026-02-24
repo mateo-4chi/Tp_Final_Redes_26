@@ -1,0 +1,3 @@
+# Configuracion del Host H5
+dhclient eth0
+

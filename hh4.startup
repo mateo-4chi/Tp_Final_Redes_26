@@ -1,0 +1,3 @@
+# Configuracion del Host H4
+dhclient eth0
+

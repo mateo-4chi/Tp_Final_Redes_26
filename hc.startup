@@ -1,0 +1,4 @@
+# Configuracion del Host C
+ip a add 10.5.0.1/23 dev eth0
+ip r add default via 10.5.1.254
+
